@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 216 25% 96%;
+    --foreground: 220 25% 12%;
+
+    --card: 220 20% 99%;
+    --card-foreground: 220 25% 12%;
+
+    --popover: 220 20% 99%;
+    --popover-foreground: 220 25% 12%;
+
+    --primary: 217 72% 53%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 25% 91%;
+    --secondary-foreground: 215 30% 30%;
+
+    --muted: 216 20% 93%;
+    --muted-foreground: 215 12% 50%;
+
+    --accent: 199 70% 55%;
+    --accent-foreground: 210 40% 12%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 216 18% 88%;
+    --input: 216 18% 88%;
+    --ring: 217 72% 53%;
+
+    --radius: 1rem;
+
+    --sage: 210 20% 75%;
+    --sage-foreground: 215 25% 28%;
+    --warm-gray: 215 8% 55%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217 72% 53%;
+  }
+
+  .dark {
+    --background: 220 18% 8%;
+    --foreground: 215 20% 92%;
+    --card: 220 18% 11%;
+    --card-foreground: 215 20% 92%;
+    --popover: 220 18% 11%;
+    --popover-foreground: 215 20% 92%;
+    --primary: 217 72% 53%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 215 18% 20%;
+    --secondary-foreground: 210 20% 80%;
+    --muted: 220 12% 16%;
+    --muted-foreground: 215 12% 55%;
+    --accent: 199 55% 45%;
+    --accent-foreground: 210 40% 95%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 12% 18%;
+    --input: 220 12% 18%;
+    --ring: 217 72% 53%;
+    --sage: 210 15% 30%;
+    --sage-foreground: 210 20% 80%;
+    --warm-gray: 215 8% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+}
+
+@layer utilities {
+  .gradient-primary {
+    background: linear-gradient(135deg, hsl(217 72% 53%), hsl(199 70% 55%));
+  }
+  .gradient-sage {
+    background: linear-gradient(135deg, hsl(210 25% 91%), hsl(215 20% 86%));
+  }
+  .shadow-soft {
+    box-shadow: 0 4px 20px -4px hsl(220 25% 12% / 0.08);
+  }
+  .shadow-card {
+    box-shadow: 0 2px 12px -2px hsl(220 25% 12% / 0.06);
+  }
+}

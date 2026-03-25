@@ -1,0 +1,13 @@
+project_id = "eylydqijwapveiurorge"
+
+[functions.semantic-match]
+verify_jwt = false
+
+[functions.person-match]
+verify_jwt = false
+
+[functions.ai-onboarding]
+verify_jwt = false
+
+[functions.validate-admin]
+verify_jwt = false
